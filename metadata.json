@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Editing v.01.2",
+  "description": "An AI-powered photo editing app that lets users upload images and edit them using text commands. Users can add objects and change the background.\n\nv.01.1",
+  "requestFramePermissions": []
+}
